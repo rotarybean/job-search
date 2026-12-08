@@ -1,0 +1,4 @@
+company	contact	role	channel	stage	last_touch	next_action	next_date	notes
+# stage: identified | researched | contacted | replied | call | process | offer | closed
+# channel: warm-intro | ats-direct | recruiter-inbound | clera | portfolio-writeup | career-page
+# NOTE: rows are added by the poller review + research sessions. This header is the schema.

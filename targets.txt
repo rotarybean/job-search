@@ -1,0 +1,14 @@
+# targets.txt - tiered targets with evidence state
+# Format: TIER | COMPANY | HUMAN (or "no contact yet - research task") | ROLE/REQ (or "none - warm approach") | WHY-FIT (one paragraph max until a human replies) | EVIDENCE (board queried w/ titles+counts+date | company known, board not queried | no board found + URL) | STATUS
+#
+# Rules:
+# - Every row carries exactly one EVIDENCE state. No remembered titles as live reqs.
+# - Two weeks with no named human = find one or cut the target.
+# - Tier 1 = bullseye (applied AI / embedded). Tier 2 = adjacent. Tier 3 = labs/scale-ups.
+#   Tier 4 = bridge income (contract/fractional/advisory, drone work, Fenton).
+# - Count remote engineering reqs BEFORE investing an hour in a brief; put the
+#   number in the first paragraph. Zero reqs = "hiring quietly, needs warm intro".
+
+TIER	COMPANY	HUMAN	ROLE	WHY-FIT	EVIDENCE	STATUS
+1	odin-dynamics	Lyndsy Simon (referral channel)	?	known via Lyndsy; board queried via Lever slug odin-dynamics (board queried 2026-12-08, 0 senior eng roles seen)	open	pending re-check
+1	(no rows yet)	-	-	First real targets come AFTER the comp screen runs - do not tier before the money pull.	-	-

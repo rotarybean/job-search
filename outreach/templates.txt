@@ -1,0 +1,20 @@
+# outreach/templates.txt - message templates
+# One template per channel. Personalize the observation; never mail-merge.
+
+## Portfolio writeup cover note (engineer-to-engineer, for named humans)
+Subject: <specific verified observation about their work>
+
+<2-3 sentences: what you noticed about their product/stack, one specific
+technical question or observation that shows you read something real.>
+
+I build in this space too - <one line: RTL-SDR/Whisper dispatch pipeline or
+RoXaS CAN-bus build, tied to their domain>. Happy to send the writeup if
+useful; either way, thanks for the work on <thing>.
+
+<Sig: Spenser Fenton, Harrison AR, (870) 416-5566, github.com/rotarybean>
+
+## Recruiter reply (queued for approval - never auto-send)
+<draft per message; structural gates first, relevance last>
+
+## Application cover note (volume channel, ~30/week)
+<short: why-fit sentence + one verified observation; never generic>

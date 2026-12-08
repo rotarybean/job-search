@@ -1,0 +1,3 @@
+# notes/comp-data.txt - observed comp bands (never invented)
+# Format: DATE | COMPANY | ROLE | BAND (as published) | SOURCE (ATS/board/portal) | CAVEAT
+# Caveat rule: band top = headroom, not forecast; location-tiered; US-remote lands mid-band.
