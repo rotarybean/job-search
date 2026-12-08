@@ -1,0 +1,56 @@
+{
+  "greenhouse": [
+    "openai", "anthropic", "mistral", "cohere", "perplexity-ai", "huggingface",
+    "databricks", "scaleapi", "weightsandbiases", "ramp", "stripe", "figma",
+    "notion", "linear", "vercel", "replit", "cursor", "anysphere",
+    "anduril", "helion", "figure", "1x-technologies", "agility", "serve",
+    "starship", "waymo", "cruise", "zoox", "baseten", "modal-labs",
+    "runway", "worldcoin", "world", "toolsforhumanity", "physicsx",
+    "skild", "nimble", "covariant", "plus-ai", "vidyard", "airtable",
+    "webflow", "retool", "cursor-ai", "graphite", "sourcegraph",
+    "octoenergy", "metamaterial", "nanome", "luma", "pika", "runwayml",
+    "elevenlabs", "suno", "conductors-ai", "cartesian", "anchorage-digital",
+    "kraken", "coinbase", "robinhood", "plaid", "brex", "mercury",
+    "ramp-business", "alpha-modeling", "jane-street", "hudson-river",
+    "two-sigma", "imc", "optiver", "akuna", "radixdlt", "tempus",
+    "pershing-square", "point72", "squarepoint", "graviton", "maven-clinical"
+  ],
+  "lever": [
+    "odin-dynamics", "notion", "spotify", "lyft", "plaid", "klarna",
+    "circle", "chime", "affirm", "webull", "mistral-ai", "cohere-ai",
+    "hume", "sierra", "cursor-ai", "graphite-dev", "sourcegraph",
+    "zoox", "baseten", "runway", "worldcoin", "world-labs",
+    "physicsx", "skild-ai", "nimble", "covariant-ai", "plus-ai",
+    "conductors", "cartesian", "anchorage", "metamaterial", "luma-ai",
+    "pika", "elevenlabs", "suno", "modal", "replit", "vercel",
+    "linear", "ramp", "brex", "mercury", "alpha-modeling", "jane-street",
+    "hudson-river", "two-sigma", "imc", "optiver", "akuna", "radixdlt"
+  ],
+  "ashby": [
+    "openai", "anthropic", "perplexity", "huggingface", "databricks",
+    "scale", "weights-and-biases", "ramp", "stripe", "figma", "notion",
+    "linear", "vercel", "replit", "anysphere", "anduril", "helion",
+    "figure-ai", "agility", "serve-robotics", "starship", "waymo",
+    "cruise", "zoox", "baseten", "modal", "runway", "worldcoin",
+    "physicsx", "skild", "elevenlabs", "suno", "conductors-ai",
+    "cartesian", "metamaterial", "luma", "pika", "sierra", "hume",
+    "sourcegraph", "graphite", "cursor", "retool", "webflow", "airtable"
+  ],
+  "workable": [
+    "anduril", "figure-ai", "zoox", "baseten", "runway", "physicsx",
+    "skild", "elevenlabs", "suno", "sierra", "hume", "sourcegraph",
+    "graphite", "retool", "webflow", "airtable", "metamaterial",
+    "luma", "pika", "modal", "vercel", "replit", "linear", "ramp",
+    "brex", "mercury", "stripe", "figma", "notion", "databricks",
+    "scale", "perplexity", "huggingface", "anthropic", "openai"
+  ],
+  "smartrecruiters": [
+    "anduril", "zoox", "waymo", "cruise", "figure-ai", "baseten",
+    "runway", "physicsx", "skild", "elevenlabs", "suno", "sierra",
+    "hume", "sourcegraph", "graphite", "retool", "webflow", "airtable",
+    "metamaterial", "luma", "pika", "modal", "vercel", "replit",
+    "linear", "ramp", "brex", "mercury", "stripe", "figma", "notion",
+    "databricks", "scale", "perplexity", "huggingface", "anthropic",
+    "openai", "mistral", "cohere"
+  ]
+}
