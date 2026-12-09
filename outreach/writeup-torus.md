@@ -26,13 +26,31 @@ constraints, and reading schematics/PCB layouts. The RX-8 gave me all
 four at once: no datasheet-perfect lab conditions, real automotive
 electrical noise, a car that will not tolerate a bus-storm hanging its
 systems, and a wiring diagram I had to interpret rather than author.
-[FILL: one paragraph — a specific bus problem you hit and how you
-diagnosed it. Termination, ground loops, a node flooding the bus,
-framing collision — the real one. This paragraph is the writeup's
-backbone; Henry's rule is verified specifics over polish.]
 
-**What I'd do differently.** [FILL: one honest "next time" — e.g.
-protocol decisions, node architecture, tooling you'd standardize on.]
+**What's next, and what will be hard.** The private bus is still in
+active build; the hard part is ahead of me, not behind. The next
+milestone is a CAN bridge between the Mazda's factory bus and my
+private one — skimming data off the OEM bus, forwarding it to a
+Raspberry Pi CM5 on the private side. Two buses, two trust domains, and
+a read-mostly skim that must not disturb the factory traffic it's
+listening to. That's the problem I'm most looking forward to: passive
+listening on a live automotive bus, with the failure modes of getting
+it wrong landing on a car that still has to start.
+
+**Where I'd do it differently — and the degraded-mode plan.** The CM5
+runs a small (0.5B) local model for on-car inference; it works, but
+it's slow. My fallback is a VPN path back to a locally hosted agentic
+AI at home — which means the car's "smart" layer degrades gracefully
+when cellular signal drops, because the on-car node keeps the
+real-time bus work independent of the cloud path. But if the CM5 can't
+perform where I need it, the honest plan B is bigger: a central GPU
+system in the house acting as the car's AI hub, with bi-directional
+communication between my agent and RoXaS — in-car assistant on the
+road, and the agent working on RoXaS's own backend firmware when the
+car's parked. Designing for connectivity loss, local-first real-time
+control, and a central fleet-side brain is, I notice, almost exactly
+the architecture your 1M-data-points-per-day fleet runs on. I've been
+practicing it in a garage.
 
 ## 2. RTL-SDR dispatch pipeline: Python on Linux, end to end
 
