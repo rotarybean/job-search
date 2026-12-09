@@ -39,7 +39,7 @@ Read this first, every session. This file is the contract between sessions.
 8. **No concurrent runs.** The poller writes state at end of run; cron and
    a manual run overlapping means double-sends/double-rows. Check the cron
    log before a manual sweep (Henry's structural rule).
-9. **Blacklist is exact-match** (Meta et al.) - never substring. "Code
+9. **Blacklist is exact-match** (Meta, Walmart et al.) - never substring. "Code
    Metal" matched "meta" once. Enforced in poller + here.
 10. **Autonomy guardrails:** applications and cold messages within the fit
     threshold + daily caps are Aria's to send. Anything beyond that (new
