@@ -1,0 +1,35 @@
+# outreach/templates.txt — Torus / Dave Rackham (2026-12-09)
+
+## 1. LinkedIn connection note (to Dave Rackham, linkedin.com/in/daverackham)
+
+Dave — saw Torus's firmware role. I built a CAN-bus network on ESP32/Pi
+nodes (RoXaS) and an RTL-SDR dispatch pipeline in Python; my Barrett
+Plastics work is PLC/machine-vision quality. Firmware is where I want
+to land. Worth a look?
+
+(293 chars. Send as-is.)
+
+## 2. Follow-up message (after he accepts, or via InMail)
+
+Thanks for connecting, Dave. I'm writing about the Firmware Engineer
+(Python / Embedded Linux) role. Quick context: I built RoXaS — a
+private CAN bus system in my 2004 RX-8, custom lighting/body controls
+on ESP32 and Pi nodes with my own message framing. Separately, an
+RTL-SDR dispatch pipeline in Python (ingest → Whisper → structured
+output), hosted on a box I maintain.
+
+Your listing calls out RS-485/Modbus/I²C/CAN and MQTT — the CAN and
+Python sides map directly to what I've shipped; Modbus/RS-485 is
+adjacent to my PLC work at Barrett Plastics. I'd rather show than tell:
+I've put together a two-page writeup of both builds for your firmware
+team. Happy to send it if useful — and if not, no hard feelings either
+way.
+
+— Spenser Fenton
+
+## 3. The writeup
+
+See outreach/writeup-torus.md — two pages, engineer-facing, RoXaS +
+RTL-SDR + honest day-job section. Two FILL blanks remain (bus-problem
+story, what-I'd-do-differently) that need Spenser's real specifics
+before sending.
